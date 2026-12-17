@@ -45,7 +45,7 @@ export default defineConfig({
         target: 'https://site.api.espn.com',
         changeOrigin: true,
         rewrite: () =>
-          '/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200',
+          '/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=2026&limit=200',
       },
     },
   },

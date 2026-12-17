@@ -16,8 +16,11 @@ interface Env {
   ASSETS: { fetch: (request: Request) => Promise<Response> };
 }
 
+// ESPN stopped accepting date ranges (`dates=20260611-20260719` now returns 400
+// "Failed to get events endpoint"). A whole-year query still works and, for the
+// fifa.world league, returns exactly the 104 WC26 fixtures (Jun 11 – Jul 19).
 const ESPN_URL =
-  'https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200';
+  'https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=2026&limit=200';
 const GAMMA = 'https://gamma-api.polymarket.com';
 const CACHE_TTL = 10; // seconds for ESPN
 const WINPROB_TTL = 60; // seconds for Polymarket
