@@ -33,7 +33,7 @@ export function ThirdPlaceRace({
       <div className="section-head">
         <h2>{archive ? '3rd-place standings' : '3rd-place race'}</h2>
         <span className="sub">
-          {archive ? 'final · 8 of 12 reached the Round of 32' : '8 of 12 advance to the Round of 32'}
+          {archive ? '8 of 12 reached the Round of 32' : '8 of 12 advance to the Round of 32'}
         </span>
       </div>
       <div className="trace-wrap">

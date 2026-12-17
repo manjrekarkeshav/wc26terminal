@@ -119,21 +119,21 @@ function Dashboard() {
       </main>
 
       <footer className="foot">
-        <span>
-          <span className="k">DATA</span> ESPN ·{' '}
+        <span className="foot-items">
+          <span><span className="k">DATA</span> ESPN</span>
           {archive ? (
             <>
-              <span className="k">STATUS</span> TOURNAMENT COMPLETE ·{' '}
-              <span className="k">REFRESH</span> PAUSED ·{' '}
+              <span><span className="k">STATUS</span> TOURNAMENT COMPLETE</span>
+              <span><span className="k">REFRESH</span> PAUSED</span>
             </>
           ) : (
             <>
-              <span className="k">TITLE ODDS</span> POLYMARKET ·{' '}
-              <span className="k">WIN%</span> MODEL ·{' '}
-              <span className="k">REFRESH</span> 10s ·{' '}
+              <span><span className="k">TITLE ODDS</span> POLYMARKET</span>
+              <span><span className="k">WIN%</span> MODEL</span>
+              <span><span className="k">REFRESH</span> 10s</span>
             </>
           )}
-          <span className="k">TZ</span> {tz}
+          <span><span className="k">TZ</span> {tz}</span>
         </span>
         <span>WC26TERMINAL</span>
       </footer>

@@ -123,15 +123,20 @@ export function TopBar({
             </button>
           </Tooltip>
         )}
-        <span className="theme-ctrl">
-          <select
-            value={theme}
-            onChange={(e) => setTheme(e.target.value as 'dark' | 'light')}
-            aria-label="Theme"
-          >
-            <option value="dark">Dark</option>
-            <option value="light">Light</option>
-          </select>
+        <span className="seg" role="group" aria-label="Theme">
+          {(['dark', 'light'] as const).map((t) => (
+            <button
+              key={t}
+              type="button"
+              aria-pressed={theme === t}
+              aria-label={t === 'dark' ? 'Dark theme' : 'Light theme'}
+              title={t === 'dark' ? 'Dark theme' : 'Light theme'}
+              onClick={() => setTheme(t)}
+            >
+              <span className="seg-ic" aria-hidden="true">{t === 'dark' ? '☾' : '☀'}</span>
+              <span className="seg-tx">{t === 'dark' ? 'Dark' : 'Light'}</span>
+            </button>
+          ))}
         </span>
       </div>
     </header>

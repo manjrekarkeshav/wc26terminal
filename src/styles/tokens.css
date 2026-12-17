@@ -22,21 +22,30 @@
   /* Win-probability bar colors — classic blue/green; round pills use other hues */
   --wp-home: #4a9eff; /* blue */
   --wp-away: #5ccb7a; /* green */
+  /* Surfaces that used to be hard-coded per theme */
+  --head: #110f0c;      /* panel / group header strip (was cool #0e1116, clashed with the warm neutrals) */
+  --chrome: #0c0b09;    /* sticky top bar + footer */
+  --track: #241f18;     /* empty part of probability / stat bars */
+  --topbar-h: 58px;     /* sticky header height, used for scroll-margin */
   --sans: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "Space Mono", ui-monospace, "SF Mono", "Menlo", Consolas, monospace;
 }
 
 html.light {
-  --bg: #f0ead9;
-  --panel: #fffefb;
-  --panel2: #e7dfca;
-  --line: rgba(120, 92, 18, 0.20);
-  --line2: rgba(120, 92, 18, 0.32);
-  --text: #1c1809;
-  --muted: #5a5137;
-  --dim: #837a5f;
+  /* Neutral light theme: one warm-grey hue, no cream/beige paper. */
+  --bg: #f4f3f0;
+  --panel: #ffffff;
+  --panel2: #ebe9e4;
+  --head: #f0eee9;
+  --chrome: #ffffff;
+  --track: #e2dfd8;
+  --line: rgba(60, 50, 25, 0.13);
+  --line2: rgba(60, 50, 25, 0.24);
+  --text: #1a1814;
+  --muted: #57524a;
+  --dim: #6f6a60;
   --amber: #7f5e0d;
-  --amber-dim: #b28d33;
+  --amber-dim: #a88a3e;
   --green: #157a42;
   --green-dim: #6cbb8c;
   --cyan: #755f18;
@@ -44,7 +53,7 @@ html.light {
   --blue: #1d55d6;
   --neon: #7f6516;
   --elim: #b3271b;
-  --draw: #b0a284;
+  --draw: #b8b2a5;
   --wp-home: #2563eb; /* blue (darker for light bg) */
   --wp-away: #1f9d57; /* green (darker for light bg) */
 }

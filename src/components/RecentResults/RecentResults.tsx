@@ -27,7 +27,7 @@ export function RecentResults({ matches, archive = false }: { matches: Match[]; 
       <div className="section-head" id="results">
         <h2>{archive ? 'Results' : 'Recent results'}</h2>
         <span className="sub">
-          {archive ? `all ${results.length} matches · final` : 'final'}
+          {archive ? `All ${results.length} matches` : 'Final scores'}
         </span>
       </div>
       <div className="stack">

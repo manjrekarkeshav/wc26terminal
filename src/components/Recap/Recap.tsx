@@ -40,10 +40,10 @@ const ROUND_DEPTH: Record<string, number> = {
  */
 export function Recap({
   matches,
-  podium,
   scorers,
 }: {
   matches: Match[];
+  /** Kept for callers; the champion now shows only in the hero and podium. */
   podium: Podium;
   scorers: ScorerRow[];
 }) {
@@ -76,17 +76,11 @@ export function Recap({
       <div className="stack">
         <div className="recap-grid">
           <div className="recap-stat">
-            <span className="rs-lab">Champion</span>
-            <span className="rs-val">
-              <span className="fl">{podium.champion.flag}</span> {podium.champion.name}
-            </span>
-          </div>
-          <div className="recap-stat">
-            <span className="rs-lab">Matches played</span>
+            <span className="rs-lab">Matches</span>
             <span className="rs-val tnum">{totals.matches}</span>
           </div>
           <div className="recap-stat">
-            <span className="rs-lab">Goals scored</span>
+            <span className="rs-lab">Goals</span>
             <span className="rs-val tnum">{totals.goals}</span>
           </div>
           <div className="recap-stat">
@@ -124,7 +118,7 @@ export function Recap({
                 <span className="fl">{flagFor(a.entry.code)}</span> {a.entry.player}{' '}
                 <span className="nat">{a.entry.code}</span>
               </span>
-              <span className="aw-detail">{a.entry.detail}</span>
+              {a.entry.detail ? <span className="aw-detail">{a.entry.detail}</span> : <span />}
             </div>
           ))}
         </div>

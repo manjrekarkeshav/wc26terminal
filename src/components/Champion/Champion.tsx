@@ -24,7 +24,7 @@ export function Champion({ podium }: { podium: Podium }) {
     <>
       <div className="section-head" id="champion">
         <h2>Champion</h2>
-        <span className="sub">{final.round ?? 'Final'} · {fmtDate(final.kickoffUtc)}</span>
+        <span className="sub">{final.round ?? 'Final'}, {fmtDate(final.kickoffUtc)}</span>
       </div>
       <div className="stack">
         <article className="panel champ-card">
@@ -51,8 +51,8 @@ export function Champion({ podium }: { podium: Podium }) {
             <span className="cs-team away">{runnerUp.abbreviation}</span>
           </div>
           <div className="champ-foot">
-            beat <span className="fl">{runnerUp.flag}</span> {runnerUp.name} in the final
-            {final.venue ? ` · ${final.venue}` : ''}
+            Beat <span className="fl">{runnerUp.flag}</span> {runnerUp.name} in the final
+            {final.venue ? ` in ${final.venue}.` : '.'}
           </div>
         </article>
       </div>

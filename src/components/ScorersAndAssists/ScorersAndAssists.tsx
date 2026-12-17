@@ -221,7 +221,7 @@ export function ScorersAndAssists({
       <div className="section-head" id="scorers">
         <h2>Golden Boot</h2>
         <span className="sub">
-          {archive ? 'final · this World Cup & all-time' : 'this World Cup & all-time · goals'}
+          {archive ? 'This World Cup and all-time' : 'this World Cup & all-time · goals'}
         </span>
       </div>
       <div className="stack">
